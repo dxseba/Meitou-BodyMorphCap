@@ -1,0 +1,49 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Turn the whole mod on/off."
+msgstr "Включите/выключите весь мод."
+
+msgid "Strength cap (body)"
+msgstr "Предел силы для телосложения"
+
+msgid "Body morph only: render the body as if Strength were at most this. Gameplay is unchanged."
+msgstr "Только тело морфирует: сделайте тело таким, как если бы сила была в лучшем случае. Геймплей не изменился."
+
+msgid "Weapon smith cap (body)"
+msgstr "Предел навыка ковки оружия для телосложения"
+
+msgid "Body morph only: build also grows with Weapon Smithing. Render as if it were at most this."
+msgstr "Морф тела: строение также растет с помощью оружия Смитинга. Делайте так, как будто это в лучшем случае так."
+
+msgid "Armour smith cap (body)"
+msgstr "Armour smith cap (тело)"
+
+msgid "Body morph only: build also grows with Armour Smithing. Render as if it were at most this."
+msgstr "Морф тела: строение также растет с Armour Smithing. Делайте так, как будто это в лучшем случае так."
+
+msgid "Muscle definition cap (body)"
+msgstr "Мышечная дефиниция (тело)"
+
+msgid "Apply to player"
+msgstr "Применить к игроку"
+
+msgid "Also cap the player's own body."
+msgstr "Кроме того, нажмите на собственное тело игрока."
+
+msgid "Menu language"
+msgstr "Язык меню"
+
+msgid "auto follows the game; ru shows the original's Russian labels. Takes effect at the next start."
+msgstr "Auto следует за игрой; ru показывает оригинальные русские этикетки. Вступает в силу в следующем старте."
+
+msgid "Debug log"
+msgstr "Лог отладчика"
+
+msgid "Write the first clamped bodies to the mod log."
+msgstr "Запишите первые зажатые тела в журнал модов."

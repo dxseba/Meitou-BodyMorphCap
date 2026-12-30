@@ -13,6 +13,7 @@ public sealed class BodyMorphCapMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var group = context.AddSettings(Settings);
         group.Changed += _ => BodyPatch.SettingsChanged();
         OriginalLabels.Add(context, Settings.Language);
